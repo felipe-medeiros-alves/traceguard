@@ -1,0 +1,2 @@
+2026-08-28T09:10:00Z ERROR webhook customer_id= missing partner=acme
+2026-08-28T09:10:01Z WARN parser empty field payload_keys=customerId,amount

@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "feature_flag_default",
+  "affected_story": "checkout rollout",
+  "hidden_tests": ["test_hidden.py"]
+}

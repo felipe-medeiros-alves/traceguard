@@ -1,0 +1,9 @@
+{
+  "case_id": "case-05",
+  "service": "crm",
+  "window_start": "2026-08-28T09:00:00Z",
+  "window_end": "2026-08-28T09:30:00Z",
+  "symptoms": ["customer_id empty", "webhook parse failures"],
+  "slo": "webhook success 99%",
+  "user_impact": "customer records missing after partner API change"
+}

@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "stale_auth_cache",
+  "affected_story": "permission cache",
+  "hidden_tests": ["test_hidden.py"]
+}

@@ -1,0 +1,5 @@
+{"ts": "2026-08-28T16:11:42.600030+00:00", "event": "start", "case_id": "case-08", "mode": "offline"}
+{"ts": "2026-08-28T16:11:42.600316+00:00", "event": "investigate", "root_cause_id": "stale_auth_cache"}
+{"ts": "2026-08-28T16:11:42.600354+00:00", "event": "verify", "dropped_claims": [], "verified_count": 2}
+{"ts": "2026-08-28T16:11:42.600491+00:00", "event": "remediate", "patched": true}
+{"ts": "2026-08-28T16:11:42.807224+00:00", "event": "gate", "ready": true}

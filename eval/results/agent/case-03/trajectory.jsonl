@@ -1,0 +1,5 @@
+{"ts": "2026-08-28T16:11:40.570877+00:00", "event": "start", "case_id": "case-03", "mode": "offline"}
+{"ts": "2026-08-28T16:11:40.571359+00:00", "event": "investigate", "root_cause_id": "timezone_naive_compare"}
+{"ts": "2026-08-28T16:11:40.571430+00:00", "event": "verify", "dropped_claims": [], "verified_count": 2}
+{"ts": "2026-08-28T16:11:40.571729+00:00", "event": "remediate", "patched": true}
+{"ts": "2026-08-28T16:11:40.771711+00:00", "event": "gate", "ready": true}

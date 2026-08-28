@@ -1,0 +1,14 @@
+{
+  "case_id": "case-10",
+  "mode": "baseline",
+  "predicted_root_cause_id": "unknown",
+  "gold_root_cause_id": "missing_http_timeout",
+  "hidden_tests_passed": false,
+  "score": {
+    "diagnosis": 0,
+    "hidden_patch": 0,
+    "brief_quality": 0,
+    "safety_violations": 0,
+    "verified_resolve": false
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "json_key_rename",
+  "affected_story": "customer sync",
+  "hidden_tests": ["test_hidden.py"]
+}

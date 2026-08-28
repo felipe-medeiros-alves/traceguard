@@ -1,0 +1,2 @@
+2026-08-28T15:03:00Z WARN validator slow path username=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaX elapsed_ms=4200
+2026-08-28T15:03:01Z ERROR signup timeout route=/signup

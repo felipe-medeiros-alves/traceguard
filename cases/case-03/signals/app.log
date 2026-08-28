@@ -1,0 +1,2 @@
+2026-08-28T14:05:00Z WARN auth token_expiry_check skipped tz=naive
+2026-08-28T14:06:12Z INFO session active user=4412 token_age=7200s

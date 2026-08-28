@@ -1,0 +1,9 @@
+{
+  "case_id": "mini",
+  "service": "billing",
+  "window_start": "2026-08-28T12:00:00Z",
+  "window_end": "2026-08-28T12:15:00Z",
+  "symptoms": ["checkout 500"],
+  "slo": "availability 99.9%",
+  "user_impact": "checkout fails"
+}

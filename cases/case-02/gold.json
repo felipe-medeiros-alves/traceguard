@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "retry_budget_off_by_one",
+  "affected_story": "payment capture",
+  "hidden_tests": ["test_hidden.py"]
+}

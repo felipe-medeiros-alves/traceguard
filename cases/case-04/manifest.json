@@ -1,0 +1,9 @@
+{
+  "case_id": "case-04",
+  "service": "checkout",
+  "window_start": "2026-08-28T16:00:00Z",
+  "window_end": "2026-08-28T16:45:00Z",
+  "symptoms": ["new checkout path 500", "feature flag spike"],
+  "slo": "checkout success 99.5%",
+  "user_impact": "new checkout enabled for all users after deploy"
+}

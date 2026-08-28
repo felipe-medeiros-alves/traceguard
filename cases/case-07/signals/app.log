@@ -1,0 +1,2 @@
+2026-08-28T13:04:00Z INFO gateway response status=200 bytes=0 route=/orders
+2026-08-28T13:04:01Z WARN downstream ValueError swallowed handler=orders

@@ -1,0 +1,9 @@
+{
+  "case_id": "case-09",
+  "service": "signup",
+  "window_start": "2026-08-28T15:00:00Z",
+  "window_end": "2026-08-28T15:20:00Z",
+  "symptoms": ["validation timeout", "CPU spike on signup"],
+  "slo": "p99 validation < 100ms",
+  "user_impact": "signup form hangs on certain usernames"
+}
