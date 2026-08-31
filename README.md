@@ -43,10 +43,6 @@ Primary metric: **verified resolve rate** (correct `root_cause_id` and hidden te
 
 See [REPRODUCTION.md](REPRODUCTION.md) and [IMPROVEMENT_CHANGELOG.md](IMPROVEMENT_CHANGELOG.md).
 
-## What existed before the hackathon
-
-Nothing in this repository predates the hackathon entry. Related personal projects (`llm-gateway`, `async-rag-pipeline`) are separate and not required.
-
 ## Main failure mode
 
 The agent can cite real log lines and still pick a correlating deploy instead of the causal code path. Verifier plus hidden tests exist to catch that; case-10 is the adversarial example.
