@@ -1,0 +1,5 @@
+{"ts": "2026-08-28T16:11:41.381577+00:00", "event": "start", "case_id": "case-05", "mode": "offline"}
+{"ts": "2026-08-28T16:11:41.382008+00:00", "event": "investigate", "root_cause_id": "json_key_rename"}
+{"ts": "2026-08-28T16:11:41.382070+00:00", "event": "verify", "dropped_claims": [], "verified_count": 2}
+{"ts": "2026-08-28T16:11:41.382334+00:00", "event": "remediate", "patched": true}
+{"ts": "2026-08-28T16:11:41.579790+00:00", "event": "gate", "ready": true}

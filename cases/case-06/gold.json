@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "unsynchronized_counter",
+  "affected_story": "event counting",
+  "hidden_tests": ["test_hidden.py"]
+}

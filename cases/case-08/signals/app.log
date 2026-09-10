@@ -1,0 +1,2 @@
+2026-08-28T10:12:00Z WARN authz cache_hit user=882 ttl_remaining=3200
+2026-08-28T10:12:30Z INFO access granted user=882 role=admin revoked=false

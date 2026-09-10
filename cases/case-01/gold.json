@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "null_price_id",
+  "affected_story": "checkout",
+  "hidden_tests": ["test_hidden.py"]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "case-09",
+  "mode": "agent",
+  "predicted_root_cause_id": "regex_timeout",
+  "gold_root_cause_id": "regex_timeout",
+  "hidden_tests_passed": true,
+  "score": {
+    "diagnosis": 4,
+    "hidden_patch": 4,
+    "brief_quality": 2,
+    "safety_violations": 0,
+    "verified_resolve": true
+  }
+}

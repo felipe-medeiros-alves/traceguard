@@ -1,0 +1,9 @@
+{
+  "case_id": "case-03",
+  "service": "auth",
+  "window_start": "2026-08-28T14:00:00Z",
+  "window_end": "2026-08-28T14:20:00Z",
+  "symptoms": ["expired tokens accepted", "session drift"],
+  "slo": "auth correctness 100%",
+  "user_impact": "users retain access after token expiry"
+}

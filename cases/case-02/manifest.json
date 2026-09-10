@@ -1,0 +1,9 @@
+{
+  "case_id": "case-02",
+  "service": "payments",
+  "window_start": "2026-08-28T08:00:00Z",
+  "window_end": "2026-08-28T08:30:00Z",
+  "symptoms": ["retry storm", "downstream overload"],
+  "slo": "p99 latency < 500ms",
+  "user_impact": "payment confirmations delayed due to excessive retries"
+}

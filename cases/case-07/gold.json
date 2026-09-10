@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "swallowed_error",
+  "affected_story": "downstream proxy",
+  "hidden_tests": ["test_hidden.py"]
+}

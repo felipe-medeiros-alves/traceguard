@@ -1,0 +1,9 @@
+{
+  "case_id": "case-08",
+  "service": "auth",
+  "window_start": "2026-08-28T10:00:00Z",
+  "window_end": "2026-08-28T10:40:00Z",
+  "symptoms": ["revoked users still authorized", "stale permissions"],
+  "slo": "authz freshness < 60s",
+  "user_impact": "revoked credentials remain valid for up to an hour"
+}

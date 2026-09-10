@@ -1,0 +1,5 @@
+{"ts": "2026-08-28T16:11:43.418741+00:00", "event": "start", "case_id": "case-10", "mode": "offline"}
+{"ts": "2026-08-28T16:11:43.419043+00:00", "event": "investigate", "root_cause_id": "missing_http_timeout"}
+{"ts": "2026-08-28T16:11:43.419093+00:00", "event": "verify", "dropped_claims": [], "verified_count": 3}
+{"ts": "2026-08-28T16:11:43.419261+00:00", "event": "remediate", "patched": true}
+{"ts": "2026-08-28T16:11:43.634307+00:00", "event": "gate", "ready": true}

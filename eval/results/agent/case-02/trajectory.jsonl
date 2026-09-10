@@ -1,0 +1,5 @@
+{"ts": "2026-08-28T16:11:40.167999+00:00", "event": "start", "case_id": "case-02", "mode": "offline"}
+{"ts": "2026-08-28T16:11:40.168258+00:00", "event": "investigate", "root_cause_id": "retry_budget_off_by_one"}
+{"ts": "2026-08-28T16:11:40.168306+00:00", "event": "verify", "dropped_claims": [], "verified_count": 2}
+{"ts": "2026-08-28T16:11:40.168457+00:00", "event": "remediate", "patched": true}
+{"ts": "2026-08-28T16:11:40.365849+00:00", "event": "gate", "ready": true}

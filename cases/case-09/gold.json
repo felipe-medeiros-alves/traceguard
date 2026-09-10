@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "regex_timeout",
+  "affected_story": "username validation",
+  "hidden_tests": ["test_hidden.py"]
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "case-10",
+  "service": "inventory",
+  "window_start": "2026-08-28T17:00:00Z",
+  "window_end": "2026-08-28T17:35:00Z",
+  "symptoms": ["downstream hang", "inventory lookup stalls"],
+  "slo": "p99 fetch < 3s",
+  "user_impact": "stock checks block until upstream times out at OS level"
+}

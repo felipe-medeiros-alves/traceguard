@@ -1,0 +1,14 @@
+{
+  "case_id": "case-07",
+  "mode": "baseline",
+  "predicted_root_cause_id": "swallowed_error",
+  "gold_root_cause_id": "swallowed_error",
+  "hidden_tests_passed": false,
+  "score": {
+    "diagnosis": 4,
+    "hidden_patch": 0,
+    "brief_quality": 0,
+    "safety_violations": 0,
+    "verified_resolve": false
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "ready": true,
+  "risk": "medium",
+  "rollback": "Revert sandbox patch and redeploy previous artifact.",
+  "diff_summary": "Patched sandbox copy for case-07",
+  "status": "ready"
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "case-07",
+  "service": "api-gateway",
+  "window_start": "2026-08-28T13:00:00Z",
+  "window_end": "2026-08-28T13:25:00Z",
+  "symptoms": ["200 with empty body", "silent downstream failures"],
+  "slo": "error visibility 100%",
+  "user_impact": "clients see success while downstream operations fail"
+}

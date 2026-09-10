@@ -1,0 +1,5 @@
+{
+  "root_cause_id": "timezone_naive_compare",
+  "affected_story": "session expiry",
+  "hidden_tests": ["test_hidden.py"]
+}
